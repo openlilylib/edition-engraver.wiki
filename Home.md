@@ -1,4 +1,4 @@
-# The OpenLilyLib Edition Engraver
+# The openLilyLib Edition Engraver
 
 
 ## What is it?  
